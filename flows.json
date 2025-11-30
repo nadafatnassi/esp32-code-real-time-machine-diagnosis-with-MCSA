@@ -1,0 +1,821 @@
+[
+    {
+        "id": "8d5a23481e7bcb36",
+        "type": "tab",
+        "label": "tsyp",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "1eb0852a67f175c1",
+        "type": "ui_base",
+        "theme": {
+            "name": "theme-dark",
+            "lightTheme": {
+                "default": "#0094CE",
+                "baseColor": "#0094CE",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": true,
+                "reset": false
+            },
+            "darkTheme": {
+                "default": "#097479",
+                "baseColor": "#097479",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": true,
+                "reset": false
+            },
+            "customTheme": {
+                "name": "Untitled Theme 1",
+                "default": "#4B7930",
+                "baseColor": "#4B7930",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+            },
+            "themeState": {
+                "base-color": {
+                    "default": "#097479",
+                    "value": "#097479",
+                    "edited": false
+                },
+                "page-titlebar-backgroundColor": {
+                    "value": "#097479",
+                    "edited": false
+                },
+                "page-backgroundColor": {
+                    "value": "#111111",
+                    "edited": false
+                },
+                "page-sidebar-backgroundColor": {
+                    "value": "#333333",
+                    "edited": false
+                },
+                "group-textColor": {
+                    "value": "#0eb8c0",
+                    "edited": false
+                },
+                "group-borderColor": {
+                    "value": "#555555",
+                    "edited": false
+                },
+                "group-backgroundColor": {
+                    "value": "#333333",
+                    "edited": false
+                },
+                "widget-textColor": {
+                    "value": "#eeeeee",
+                    "edited": false
+                },
+                "widget-backgroundColor": {
+                    "value": "#097479",
+                    "edited": false
+                },
+                "widget-borderColor": {
+                    "value": "#333333",
+                    "edited": false
+                },
+                "base-font": {
+                    "value": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+                }
+            },
+            "angularTheme": {
+                "primary": "indigo",
+                "accents": "blue",
+                "warn": "red",
+                "background": "grey",
+                "palette": "light"
+            }
+        },
+        "site": {
+            "name": "Node-RED Dashboard",
+            "hideToolbar": "false",
+            "allowSwipe": "false",
+            "lockMenu": "false",
+            "allowTempTheme": "false",
+            "dateFormat": "DD/MM/YYYY",
+            "sizes": {
+                "sx": 48,
+                "sy": 48,
+                "gx": 6,
+                "gy": 6,
+                "cx": 6,
+                "cy": 6,
+                "px": 0,
+                "py": 0
+            }
+        }
+    },
+    {
+        "id": "1c5bba0913bc14e7",
+        "type": "ui_tab",
+        "name": "main",
+        "icon": "dashboard",
+        "order": 1,
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "d73dd9c9e3a3cfb0",
+        "type": "ui_group",
+        "name": "Group 1",
+        "tab": "1c5bba0913bc14e7",
+        "order": 1,
+        "disp": true,
+        "width": 6
+    },
+    {
+        "id": "3e1daf8d282d33eb",
+        "type": "ui_group",
+        "name": "Group 2",
+        "tab": "1c5bba0913bc14e7",
+        "order": 2,
+        "disp": true,
+        "width": 6
+    },
+    {
+        "id": "b9454de44c68b82c",
+        "type": "ui_group",
+        "name": "Group 3",
+        "tab": "1c5bba0913bc14e7",
+        "order": 3,
+        "disp": true,
+        "width": 6
+    },
+    {
+        "id": "805569e4e8cb137b",
+        "type": "ui_group",
+        "name": "Group 4",
+        "tab": "1c5bba0913bc14e7",
+        "order": 4,
+        "disp": true,
+        "width": 6
+    },
+    {
+        "id": "2d7c51412e7847b4",
+        "type": "ui_group",
+        "name": "Group 5",
+        "tab": "1c5bba0913bc14e7",
+        "order": 5,
+        "disp": true,
+        "width": 6
+    },
+    {
+        "id": "8de22dfddf843e5c",
+        "type": "ui_group",
+        "name": "Group 6",
+        "tab": "1c5bba0913bc14e7",
+        "order": 6,
+        "disp": true,
+        "width": 6
+    },
+    {
+        "id": "8e3053212719273d",
+        "type": "ui_group",
+        "name": "Group 7",
+        "tab": "1c5bba0913bc14e7",
+        "order": 7,
+        "disp": true,
+        "width": 6
+    },
+    {
+        "id": "9d946a2c48d625d0",
+        "type": "ui_group",
+        "name": "Group 8",
+        "tab": "1c5bba0913bc14e7",
+        "order": 8,
+        "disp": true,
+        "width": 6
+    },
+    {
+        "id": "1c1632e1bfd52500",
+        "type": "ui_group",
+        "name": "Group 9",
+        "tab": "1c5bba0913bc14e7",
+        "order": 9,
+        "disp": true,
+        "width": 6
+    },
+    {
+        "id": "d8a42f11b1ba3292",
+        "type": "ui_group",
+        "name": "Group 10",
+        "tab": "1c5bba0913bc14e7",
+        "order": 10,
+        "disp": true,
+        "width": 6
+    },
+    {
+        "id": "c8e779c7c579da03",
+        "type": "ui_group",
+        "name": "Group 11",
+        "tab": "1c5bba0913bc14e7",
+        "order": 11,
+        "disp": true,
+        "width": 6
+    },
+    {
+        "id": "78c67d05dc8a716a",
+        "type": "ui_group",
+        "name": "Group 12",
+        "tab": "1c5bba0913bc14e7",
+        "order": 12,
+        "disp": true,
+        "width": 6
+    },
+    {
+        "id": "26826256a257f303",
+        "type": "ui_group",
+        "name": "Group 13",
+        "tab": "1c5bba0913bc14e7",
+        "order": 13,
+        "disp": true,
+        "width": 6
+    },
+    {
+        "id": "644df4773ee325a4",
+        "type": "ui_group",
+        "name": "Group 14",
+        "tab": "1c5bba0913bc14e7",
+        "order": 14,
+        "disp": true,
+        "width": 6
+    },
+    {
+        "id": "ac28d604b91a6a75",
+        "type": "ui_group",
+        "name": "Group 15",
+        "tab": "1c5bba0913bc14e7",
+        "order": 15,
+        "disp": true,
+        "width": 6
+    },
+    {
+        "id": "2df1a42e241cdbd5",
+        "type": "ui_group",
+        "name": "Group 16",
+        "tab": "1c5bba0913bc14e7",
+        "order": 16,
+        "disp": true,
+        "width": 6
+    },
+    {
+        "id": "ac6bf8811ee3b28c",
+        "type": "ui_group",
+        "name": "Group 17",
+        "tab": "1c5bba0913bc14e7",
+        "order": 17,
+        "disp": true,
+        "width": 6
+    },
+    {
+        "id": "0a13985d733d47fc",
+        "type": "ui_group",
+        "name": "Group 18",
+        "tab": "1c5bba0913bc14e7",
+        "order": 18,
+        "disp": true,
+        "width": 6
+    },
+    {
+        "id": "ab5c496107ea9b20",
+        "type": "ui_group",
+        "name": "Group 19",
+        "tab": "1c5bba0913bc14e7",
+        "order": 19,
+        "disp": true,
+        "width": 6
+    },
+    {
+        "id": "e9e53d8204ad1feb",
+        "type": "ui_group",
+        "name": "Group 20",
+        "tab": "1c5bba0913bc14e7",
+        "order": 20,
+        "disp": true,
+        "width": 6
+    },
+    {
+        "id": "a06db178749c6827",
+        "type": "ui_group",
+        "name": "Group 21",
+        "tab": "1c5bba0913bc14e7",
+        "order": 21,
+        "disp": true,
+        "width": 6
+    },
+    {
+        "id": "cafd9a5e74b80be4",
+        "type": "ui_group",
+        "name": "Group 22",
+        "tab": "1c5bba0913bc14e7",
+        "order": 22,
+        "disp": true,
+        "width": 6
+    },
+    {
+        "id": "2dc5204547a9b6f7",
+        "type": "ui_group",
+        "name": "Group 23",
+        "tab": "1c5bba0913bc14e7",
+        "order": 23,
+        "disp": true,
+        "width": 6
+    },
+    {
+        "id": "0db855b843ec24ca",
+        "type": "ui_group",
+        "name": "Group 24",
+        "tab": "1c5bba0913bc14e7",
+        "order": 24,
+        "disp": true,
+        "width": 6
+    },
+    {
+        "id": "307bc77f19550d63",
+        "type": "mqtt-broker",
+        "name": "",
+        "broker": "172.20.10.4",
+        "port": 1883,
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": 4,
+        "keepalive": 60,
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "4599a7472d869402",
+        "type": "ui_group",
+        "name": "Group 25",
+        "tab": "1c5bba0913bc14e7",
+        "order": 25,
+        "disp": true,
+        "width": 6
+    },
+    {
+        "id": "8debea6f95db91a5",
+        "type": "ui_group",
+        "name": "Group 26",
+        "tab": "1c5bba0913bc14e7",
+        "order": 26,
+        "disp": true,
+        "width": 6
+    },
+    {
+        "id": "7a12547f8cfd2521",
+        "type": "ui_group",
+        "name": "Group 27",
+        "tab": "1c5bba0913bc14e7",
+        "order": 27,
+        "disp": true,
+        "width": 6
+    },
+    {
+        "id": "45d680e3a76d022d",
+        "type": "ui_group",
+        "name": "Group 28",
+        "tab": "1c5bba0913bc14e7",
+        "order": 28,
+        "disp": true,
+        "width": 6
+    },
+    {
+        "id": "d6b93ae32b67e405",
+        "type": "ui_group",
+        "name": "Group 29",
+        "tab": "1c5bba0913bc14e7",
+        "order": 29,
+        "disp": true,
+        "width": 6
+    },
+    {
+        "id": "17a410091de1e735",
+        "type": "ui_group",
+        "name": "Group 30",
+        "tab": "1c5bba0913bc14e7",
+        "order": 30,
+        "disp": true,
+        "width": 6
+    },
+    {
+        "id": "477852aad3da5aa5",
+        "type": "mqtt-broker",
+        "name": "hedha howa",
+        "broker": "172.20.10.4",
+        "port": 1883,
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": 4,
+        "keepalive": 60,
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "9263c715ae729d1b",
+        "type": "mqtt-broker",
+        "name": "hedha lekher",
+        "broker": "172.18.173.7",
+        "port": 1883,
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": 4,
+        "keepalive": 60,
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "b424c578adefd178",
+        "type": "global-config",
+        "env": [],
+        "modules": {
+            "node-red-dashboard": "3.6.6"
+        }
+    },
+    {
+        "id": "599a387939262d76",
+        "type": "mqtt in",
+        "z": "8d5a23481e7bcb36",
+        "name": "",
+        "topic": "industrial/machine/status",
+        "qos": "0",
+        "datatype": "auto-detect",
+        "broker": "9263c715ae729d1b",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 110,
+        "y": 220,
+        "wires": [
+            [
+                "33f8a941dec7356d",
+                "5c0df1108a9e3b0a"
+            ]
+        ]
+    },
+    {
+        "id": "93c70a1363c12445",
+        "type": "ui_gauge",
+        "z": "8d5a23481e7bcb36",
+        "name": "",
+        "group": "d73dd9c9e3a3cfb0",
+        "order": 3,
+        "width": 0,
+        "height": 0,
+        "gtype": "gage",
+        "title": "temperature",
+        "label": "°C",
+        "format": "{{value}}",
+        "min": 0,
+        "max": "100",
+        "colors": [
+            "#00b500",
+            "#e6e600",
+            "#ca3838"
+        ],
+        "seg1": "",
+        "seg2": "",
+        "diff": false,
+        "className": "",
+        "x": 670,
+        "y": 100,
+        "wires": []
+    },
+    {
+        "id": "33f8a941dec7356d",
+        "type": "function",
+        "z": "8d5a23481e7bcb36",
+        "name": "function 1",
+        "func": "// msg.payload is a JSON string, so parse it first\nlet data = (typeof msg.payload === \"string\") ? JSON.parse(msg.payload) : msg.payload;\n\n// Create separate messages\nlet msgTemp = { payload: data.temperature };\nlet msgHum = { payload: data.humidity };\nlet msgVib = { payload: data.vibration };\nlet msgGas = { payload: data.gas };\nlet msgCurr1 = { payload: data.current1 };\nlet msgCurr2 = { payload: data.current2 };\nlet msgCurr3 = { payload: data.current3 };\nlet msgCurr4 = { payload: data.current4 };\nlet msgHealth = { payload: data.health_status };\n\n// Return all as an array for multiple outputs\nreturn [msgTemp, msgHum, msgVib, msgGas, msgCurr1, msgCurr2, msgCurr3, msgCurr4, msgHealth];\n",
+        "outputs": 9,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 360,
+        "y": 100,
+        "wires": [
+            [
+                "93c70a1363c12445"
+            ],
+            [
+                "32a630be1653012e"
+            ],
+            [
+                "c3ef1d8eb7baee27"
+            ],
+            [
+                "7ddbe1e9deb0f70e"
+            ],
+            [
+                "1f3f81c7029fc766"
+            ],
+            [
+                "80301c52b2f61334"
+            ],
+            [
+                "5287fa6db680e4f7"
+            ],
+            [
+                "7171722b017095de"
+            ],
+            [
+                "5d72431ede456493"
+            ]
+        ]
+    },
+    {
+        "id": "5c0df1108a9e3b0a",
+        "type": "debug",
+        "z": "8d5a23481e7bcb36",
+        "name": "debug 1",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 400,
+        "y": 360,
+        "wires": []
+    },
+    {
+        "id": "7ddbe1e9deb0f70e",
+        "type": "ui_gauge",
+        "z": "8d5a23481e7bcb36",
+        "name": "",
+        "group": "805569e4e8cb137b",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "gtype": "gage",
+        "title": "CO2 level",
+        "label": "ppm",
+        "format": "{{value}} CO2",
+        "min": 0,
+        "max": "2000",
+        "colors": [
+            "#00b500",
+            "#e6e600",
+            "#ca3838"
+        ],
+        "seg1": "",
+        "seg2": "",
+        "diff": false,
+        "className": "",
+        "x": 660,
+        "y": 220,
+        "wires": []
+    },
+    {
+        "id": "5d72431ede456493",
+        "type": "ui_text",
+        "z": "8d5a23481e7bcb36",
+        "group": "8de22dfddf843e5c",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "name": "",
+        "label": "health",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "className": "",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#000000",
+        "x": 670,
+        "y": 440,
+        "wires": []
+    },
+    {
+        "id": "1f3f81c7029fc766",
+        "type": "ui_numeric",
+        "z": "8d5a23481e7bcb36",
+        "name": "",
+        "label": "ch1 current",
+        "tooltip": "",
+        "group": "2d7c51412e7847b4",
+        "order": 0,
+        "width": 0,
+        "height": 0,
+        "wrap": false,
+        "passthru": true,
+        "topic": "topic",
+        "topicType": "msg",
+        "format": "{{value}}",
+        "min": 0,
+        "max": 10,
+        "step": 1,
+        "className": "",
+        "x": 670,
+        "y": 260,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "80301c52b2f61334",
+        "type": "ui_numeric",
+        "z": "8d5a23481e7bcb36",
+        "name": "",
+        "label": "ch2 current",
+        "tooltip": "",
+        "group": "2d7c51412e7847b4",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "wrap": false,
+        "passthru": true,
+        "topic": "topic",
+        "topicType": "msg",
+        "format": "{{value}}",
+        "min": 0,
+        "max": 10,
+        "step": 1,
+        "className": "",
+        "x": 670,
+        "y": 300,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "5287fa6db680e4f7",
+        "type": "ui_numeric",
+        "z": "8d5a23481e7bcb36",
+        "name": "",
+        "label": "ch3 current",
+        "tooltip": "",
+        "group": "2d7c51412e7847b4",
+        "order": 2,
+        "width": 0,
+        "height": 0,
+        "wrap": false,
+        "passthru": true,
+        "topic": "topic",
+        "topicType": "msg",
+        "format": "{{value}}",
+        "min": 0,
+        "max": 10,
+        "step": 1,
+        "className": "",
+        "x": 670,
+        "y": 340,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "7171722b017095de",
+        "type": "ui_numeric",
+        "z": "8d5a23481e7bcb36",
+        "name": "",
+        "label": "ch4 current",
+        "tooltip": "",
+        "group": "2d7c51412e7847b4",
+        "order": 3,
+        "width": 0,
+        "height": 0,
+        "wrap": false,
+        "passthru": true,
+        "topic": "topic",
+        "topicType": "msg",
+        "format": "{{value}}",
+        "min": 0,
+        "max": 10,
+        "step": 1,
+        "className": "",
+        "x": 670,
+        "y": 380,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "32a630be1653012e",
+        "type": "ui_text",
+        "z": "8d5a23481e7bcb36",
+        "group": "d73dd9c9e3a3cfb0",
+        "order": 2,
+        "width": 0,
+        "height": 0,
+        "name": "",
+        "label": "Humidity",
+        "format": "{{msg.payload}} %",
+        "layout": "row-spread",
+        "className": "",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#000000",
+        "x": 660,
+        "y": 140,
+        "wires": []
+    },
+    {
+        "id": "c3ef1d8eb7baee27",
+        "type": "ui_gauge",
+        "z": "8d5a23481e7bcb36",
+        "name": "",
+        "group": "b9454de44c68b82c",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "gtype": "gage",
+        "title": "vibration",
+        "label": "units",
+        "format": "{{value}}",
+        "min": 0,
+        "max": "1",
+        "colors": [
+            "#00b500",
+            "#e6e600",
+            "#ca3838"
+        ],
+        "seg1": "",
+        "seg2": "",
+        "diff": false,
+        "className": "",
+        "x": 680,
+        "y": 180,
+        "wires": []
+    },
+    {
+        "id": "b25755858331b92e",
+        "type": "ui_template",
+        "z": "8d5a23481e7bcb36",
+        "group": "",
+        "name": "css",
+        "order": 0,
+        "width": 0,
+        "height": 0,
+        "format": "<div layout=\"row\" layout-align=\"space-between\">\n  <p>The number is</p>\n  <font color=\"{{((msg.payload || 0) % 2 === 0) ? 'green' : 'red'}}\">\n    {{(msg.payload || 0) % 2 === 0 ? 'even' : 'odd'}}\n  </font>\n</div>",
+        "storeOutMessages": true,
+        "fwdInMessages": true,
+        "resendOnRefresh": true,
+        "templateScope": "global",
+        "className": "/* ============================================    NODE-RED FLOW EDITOR DARK THEME    ============================================ */  /* Main editor background */ #red-ui-workspace {     background: #1e1e1e !important; }  /* Grid lines */ #red-ui-workspace-chart {     background-color: #1e1e1e !important;     background-image:          linear-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px),         linear-gradient(90deg, rgba(255, 255, 255, 0.05) 1px, transparent 1px) !important; }  /* Node styling */ .red-ui-flow-node {     filter: brightness(0.95) contrast(1.1); }  /* Node labels */ .red-ui-flow-node-label {     fill: #e0e0e0 !important;     font-weight: 500; }  /* Connection wires */ .red-ui-flow-link-line {     stroke: #6b7280 !important;     stroke-width: 2 !important; }  .red-ui-flow-link-line:hover {     stroke: #9ca3af !important;     stroke-width: 3 !important; }  /* Selected node highlight */ .red-ui-flow-node-selected {     stroke: #3b82f6 !important;     stroke-width: 3 !important; }   /* ============================================    NODE-RED DASHBOARD DARK THEME    ============================================ */  /* Main dashboard background */ body, .nr-dashboard-theme {     background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%) !important;     color: #e2e8f0 !important;     font-family: 'Inter', 'Segoe UI', system-ui, sans-serif; }  /* Dashboard header/navbar */ md-toolbar, .md-toolbar-tools {     background: linear-gradient(90deg, #1e40af 0%, #3b82f6 100%) !important;     box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.3); }  /* Group containers */ md-card, .nr-dashboard-card {     background: rgba(30, 41, 59, 0.8) !important;     backdrop-filter: blur(10px);     border: 1px solid rgba(148, 163, 184, 0.1) !important;     border-radius: 12px !important;     box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.3) !important;     margin: 16px;     padding: 20px; }  /* Group headers */ md-card-title, .nr-dashboard-card-title {     color: #60a5fa !important;     font-size: 1.25rem !important;     font-weight: 600 !important;     border-bottom: 2px solid rgba(59, 130, 246, 0.3);     padding-bottom: 12px;     margin-bottom: 20px; }  /* Gauge styling */ .nr-dashboard-gauge svg {     filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.3)); }  .nr-dashboard-gauge text {     fill: #e2e8f0 !important;     font-weight: 600 !important;     font-size: 1.5rem !important; }  /* Gauge arc colors - professional gradient */ .nr-dashboard-gauge .arc {     stroke-width: 18 !important; }  /* Text displays */ .nr-dashboard-text {     background: rgba(15, 23, 42, 0.6) !important;     border: 1px solid rgba(148, 163, 184, 0.2);     border-radius: 8px;     padding: 12px 16px;     color: #f1f5f9 !important;     font-size: 1rem;     font-weight: 500; }  /* Numeric displays with units */ .nr-dashboard-text .value {     font-size: 2rem !important;     font-weight: 700 !important;     color: #60a5fa !important;     text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3); }  .nr-dashboard-text .unit {     font-size: 1rem !important;     color: #94a3b8 !important;     margin-left: 8px; }  /* Status indicators */ .nr-dashboard-text.status {     border-left: 4px solid #3b82f6; }  .nr-dashboard-text.status.warning {     border-left-color: #f59e0b;     background: rgba(245, 158, 11, 0.1) !important; }  .nr-dashboard-text.status.error {     border-left-color: #ef4444;     background: rgba(239, 68, 68, 0.1) !important; }  .nr-dashboard-text.status.success {     border-left-color: #10b981;     background: rgba(16, 185, 129, 0.1) !important; }  /* Buttons */ md-button, .nr-dashboard-button {     background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%) !important;     color: white !important;     border-radius: 8px !important;     font-weight: 600 !important;     text-transform: uppercase;     letter-spacing: 0.5px;     box-shadow: 0 4px 6px -1px rgba(59, 130, 246, 0.4) !important;     transition: all 0.3s ease; }  md-button:hover {     transform: translateY(-2px);     box-shadow: 0 6px 8px -1px rgba(59, 130, 246, 0.6) !important; }  /* Sliders */ md-slider {     background: rgba(148, 163, 184, 0.2) !important; }  md-slider .md-track-fill {     background: linear-gradient(90deg, #3b82f6 0%, #60a5fa 100%) !important; }  md-slider .md-thumb {     background: #3b82f6 !important;     border: 3px solid white;     box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3); }  /* Charts */ .nr-dashboard-chart {     background: rgba(15, 23, 42, 0.4) !important;     border-radius: 8px;     padding: 16px; }  /* Labels and text */ label, .nr-dashboard-label {     color: #cbd5e1 !important;     font-weight: 500;     font-size: 0.875rem;     text-transform: uppercase;     letter-spacing: 0.5px;     margin-bottom: 8px; }  /* Input fields */ input, textarea, select {     background: rgba(15, 23, 42, 0.6) !important;     border: 1px solid rgba(148, 163, 184, 0.3) !important;     border-radius: 6px !important;     color: #e2e8f0 !important;     padding: 10px 12px;     transition: all 0.2s ease; }  input:focus, textarea:focus, select:focus {     border-color: #3b82f6 !important;     box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.2);     outline: none; }  /* Scrollbar styling */ ::-webkit-scrollbar {     width: 10px;     height: 10px; }  ::-webkit-scrollbar-track {     background: rgba(15, 23, 42, 0.4);     border-radius: 5px; }  ::-webkit-scrollbar-thumb {     background: rgba(148, 163, 184, 0.4);     border-radius: 5px;     transition: background 0.2s ease; }  ::-webkit-scrollbar-thumb:hover {     background: rgba(148, 163, 184, 0.6); }  /* Animations for smooth loading */ @keyframes fadeIn {     from { opacity: 0; transform: translateY(10px); }     to { opacity: 1; transform: translateY(0); } }  md-card {     animation: fadeIn 0.4s ease-out; }  /* Responsive adjustments */ @media (max-width: 768px) {     md-card {         margin: 8px;         padding: 16px;     }          .nr-dashboard-text .value {         font-size: 1.5rem !important;     } }",
+        "x": 90,
+        "y": 380,
+        "wires": [
+            []
+        ]
+    }
+]
